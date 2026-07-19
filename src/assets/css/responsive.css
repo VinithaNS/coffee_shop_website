@@ -1,0 +1,95 @@
+/* ==============================
+   Large Desktop (1200px and up)
+============================== */
+
+@media (min-width: 1200px) {
+  .container {
+    max-width: 1320px;
+    margin: auto;
+  }
+}
+
+/* ==============================
+   Laptop (992px–1199px)
+============================== */
+
+@media (max-width: 1199px) {
+  .container {
+    width: 90%;
+    margin: auto;
+  }
+
+  h1 {
+    font-size: 52px;
+  }
+
+  h2 {
+    font-size: 38px;
+  }
+}
+
+/* ==============================
+   Tablet (768px–991px)
+============================== */
+
+@media (max-width: 991px) {
+  section {
+    padding: 70px 25px;
+  }
+
+  h1 {
+    font-size: 42px;
+  }
+
+  h2 {
+    font-size: 34px;
+  }
+
+  p {
+    font-size: 15px;
+  }
+}
+
+/* ==============================
+   Mobile (576px–767px)
+============================== */
+
+@media (max-width: 767px) {
+  section {
+    padding: 60px 20px;
+  }
+
+  h1 {
+    font-size: 34px;
+  }
+
+  h2 {
+    font-size: 28px;
+  }
+
+  p {
+    font-size: 14px;
+  }
+
+  button {
+    width: 100%;
+  }
+}
+
+/* ==============================
+   Small Mobile (≤575px)
+============================== */
+
+@media (max-width: 575px) {
+  section {
+    padding: 50px 15px;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+
+  h2 {
+    font-size: 24px;
+  }
+}
